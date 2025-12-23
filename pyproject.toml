@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "langgraph-assistant"
+version = "0.1.0"
+description = "A LangGraph-powered AI Assistant"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+packages = [{include = "app"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+langgraph = "^1.0.5"
+langchain = "^1.2.0"
+litellm = "^1.80.11"
+streamlit = "^1.52.2"
+python-dotenv = "^1.2.1"
+numpy = "^2.4.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
