@@ -12,7 +12,7 @@ An agentic AI workflow built with LangGraph, LiteLLM, and Streamlit. This assist
 
 1. **Clone the repository** 
    ```bash
-   git clone https://github.com/Nikhil-Maheshwari-10/Langgraph-assistant.git
+   git clone https://github.com/Nikhil-Maheshwari-10/LangGraph-assistant.git
    ```
 2. **Install dependencies**:
    ```bash
